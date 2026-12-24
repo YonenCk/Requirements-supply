@@ -1,0 +1,15 @@
+\begin{table}[htbp]
+    \centering
+    \caption{Test accuracy and 95\% Wilson confidence intervals for single-task and joint training.}
+    \label{tab:accuracy-ci}
+    \begin{tabular}{lcc}
+        \hline
+        \textbf{Company} & \textbf{Single Accuracy (95\% CI)} & \textbf{Joint Accuracy (95\% CI)} \\
+        \hline
+        Amazon    & 0.468 [0.377, 0.561]          & \textbf{0.486 [0.394, 0.579]} \\
+        Apple     & 0.569 [0.475, 0.658]          & \textbf{0.587 [0.493, 0.675]} \\
+        Intel     & 0.505 [0.412, 0.597]          & \textbf{0.596 [0.502, 0.684]} \\
+        Microsoft & \textbf{0.532 [0.439, 0.623]} & 0.514 [0.421, 0.606]          \\
+        \hline
+    \end{tabular}
+\end{table}
